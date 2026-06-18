@@ -1,0 +1,93 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    padding:20px;
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:8px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-group{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.form-group input,
+.form-group select{
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+#content{
+    flex:2;
+}
+
+#dueDate{
+    flex:1.5;
+}
+
+#status{
+    flex:1.5;
+}
+
+#assignedTo{
+    flex:2;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+#btnSubmit{
+    background:#0d6efd;
+    color:white;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th,
+td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+}
+
+th{
+    background:#f3f3f3;
+}
+
+.btn-edit{
+    background:orange;
+    color:white;
+    margin-right:5px;
+}
+
+.btn-delete{
+    background:red;
+    color:white;
+}

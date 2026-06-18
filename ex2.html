@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management</title>
+    <link rel="stylesheet" href="./ex2.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Task Management</h1>
+
+        <div class="form-group">
+            <input type="text" id="content" placeholder="Content">
+
+            <input type="date" id="dueDate">
+
+            <select id="status">
+                <option value="">Choose status</option>
+                <option value="Pending">Pending</option>
+                <option value="Completed">Completed</option>
+            </select>
+
+            <input type="text" id="assignedTo" placeholder="Username">
+
+            <button id="btnSubmit">Submit</button>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Content</th>
+                    <th>Due date</th>
+                    <th>Status</th>
+                    <th>Assigned to</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="taskList">
+
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./ex2.js"></script>
+
+</body>
+</html>
